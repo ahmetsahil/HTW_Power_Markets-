@@ -120,7 +120,7 @@
     "buy that electricity on the wholesale market. Before deciding **how**, we need to\n",
     "understand what our customers use and what the market is offering.\n",
     "\n",
-    "No hedge is designed in Part 1. This is the homework you do first."
+    "No hedge is designed in Part 1."
    ]
   },
   {
@@ -129,11 +129,10 @@
    "metadata": {},
    "source": [
     "---\n",
-    "## Step 0 — Check the data before trusting it\n",
+    "## Step 0 — Check the data\n",
     "\n",
     "Six files were handed to us. Before drawing a single chart it is worth asking\n",
-    "three boring questions, because if the answer to any of them is wrong,\n",
-    "everything downstream is quietly wrong too.\n",
+    "three questions.\n",
     "\n",
     "1. **Does every file have the same number of rows?** They all have to sit on the\n",
     "   same 15-minute grid, otherwise we cannot line them up.\n",
@@ -320,7 +319,7 @@
     "  15-minute pattern we later see in our *costs* comes from our *load*, not from\n",
     "  the price.\n",
     "- reBAP is the opposite — only 1 hour out of 8,784 happens to have four equal\n",
-    "  values. It genuinely moves every 15 minutes.\n",
+    "  values. It moves every 15 minutes.\n",
     "- **The clock changes are in the data.** 31 March has 92 quarter-hours instead\n",
     "  of 96 (the 02:00 hour never happens) and 27 October has 100 (the 02:00 hour\n",
     "  happens twice). This is the \"anything unusual\" the brief asks us to note. It\n",
